@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#2E7D32</color>
+    <string name="app_name">SplitShare</string>
+    <string name="gcm_defaultSenderId" translatable="false">000000000000</string>
+    <string name="google_api_key" translatable="false">REPLACE_ME</string>
+    <string name="google_app_id" translatable="false">1:000000000000:android:0000000000000000000000</string>
+    <string name="google_crash_reporting_api_key" translatable="false">REPLACE_ME</string>
+    <string name="google_storage_bucket" translatable="false">REPLACE_ME.appspot.com</string>
+    <string name="project_id" translatable="false">REPLACE_ME</string>
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ic_launcher_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/avd_splash</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="postSplashScreenTheme">@style/Theme.SplitShare</item>
+    </style>
+    <style name="Theme.SplitShare" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

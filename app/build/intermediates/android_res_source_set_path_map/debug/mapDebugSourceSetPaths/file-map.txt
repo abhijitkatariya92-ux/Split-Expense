@@ -1,0 +1,10 @@
+com.example.splitshare.app-pngs-0 C:\Users\Abhi\Downloads\splitshare-clone\app\build\generated\res\pngs\debug
+com.example.splitshare.app-res-1 C:\Users\Abhi\Downloads\splitshare-clone\app\build\generated\res\processDebugGoogleServices
+com.example.splitshare.app-resValues-2 C:\Users\Abhi\Downloads\splitshare-clone\app\build\generated\res\resValues\debug
+com.example.splitshare.app-updated_navigation_xml-3 C:\Users\Abhi\Downloads\splitshare-clone\app\build\generated\updated_navigation_xml\debug
+com.example.splitshare.app-packageDebugResources-4 C:\Users\Abhi\Downloads\splitshare-clone\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.splitshare.app-packageDebugResources-5 C:\Users\Abhi\Downloads\splitshare-clone\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.splitshare.app-debug-6 C:\Users\Abhi\Downloads\splitshare-clone\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.splitshare.app-debug-7 C:\Users\Abhi\Downloads\splitshare-clone\app\src\debug\res
+com.example.splitshare.app-main-8 C:\Users\Abhi\Downloads\splitshare-clone\app\src\main\res
+gradleHome-0 C:\Users\Abhi\.gradle
